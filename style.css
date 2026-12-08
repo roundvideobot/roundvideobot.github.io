@@ -56,14 +56,15 @@ ol.steps li{counter-increment:s;position:relative;padding:.35rem 0 .35rem 3rem;m
 ol.steps li::before{content:counter(s);position:absolute;left:0;top:.2rem;width:2.1rem;height:2.1rem;border-radius:50%;border:3px solid var(--sky);color:var(--deep);font-weight:700;display:grid;place-items:center;font-size:.95rem}
 .home ol.steps,.kinds,.plans,.home dl,.nums,ul.guides{display:grid;gap:1rem;list-style:none;padding:0;margin:0 0 1rem}
 .home ol.steps li,.kinds li,.plan,.home dl div,ul.guides a{background:var(--card);border:1px solid var(--line);border-radius:1.25rem;padding:1.25rem 1.4rem;margin:0}
-.home ol.steps li{padding-left:4.4rem;min-height:4.2rem}
-.home ol.steps li::before{left:1.4rem;top:1rem}
-@media (min-width:48rem){.home ol.steps{grid-template-columns:repeat(3,1fr)}.home ol.steps li{padding:4.2rem 1.4rem 1.25rem}.home ol.steps li::before{top:1.25rem}}
+.home ol.steps li{display:flex;flex-direction:column;align-items:flex-start;padding:0 1.4rem 1.25rem;overflow:hidden}
+.home ol.steps li::before{position:static;margin-bottom:.6rem}
+.home ol.steps img{order:-1;display:block;width:calc(100% + 2.8rem);height:auto;margin:0 -1.4rem 1rem}
+@media (min-width:48rem){.home ol.steps{grid-template-columns:repeat(3,1fr)}}
 
 /* what you can send */
 .kinds{grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr))}
-.kinds li{display:grid;justify-items:center;gap:.5rem;font-weight:600;text-align:center}
-.kinds svg{width:2.2rem;height:2.2rem;fill:none;stroke:var(--sky);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kinds li{padding:0 0 1rem;overflow:hidden;font-weight:600;text-align:center}
+.kinds img{display:block;width:100%;height:auto;margin-bottom:.9rem}
 
 /* plans */
 .plans{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
@@ -80,7 +81,9 @@ dl{margin:0}
 dt{font-weight:700;margin-top:.9rem}
 dd{margin:0;color:var(--soft)}
 .home dl{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.home dt{margin:0}
+.home dl div{padding-top:0;overflow:hidden}
+.home dt{margin:0;display:flex;flex-wrap:wrap;align-items:center}
+.home dt img{order:-1;width:calc(100% + 2.8rem);height:auto;margin:0 -1.4rem 1rem}
 .home dt::before{content:"✓";color:var(--sky);font-weight:700;margin-right:.5rem}
 
 /* numbers */

@@ -104,7 +104,6 @@ footer p{margin:.3rem 0}
 footer .legal-links a{margin-right:1rem}
 
 /* comparison tables */
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .table{position:relative;overflow-x:auto;margin:1.5rem 0;border:1px solid var(--line);border-radius:1.25rem}
 table{width:100%;border-collapse:collapse;font-size:.95rem}
 caption{text-align:left;padding:.8rem 1rem;color:var(--soft);font-size:.9rem}

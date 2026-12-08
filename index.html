@@ -14,112 +14,90 @@
 <meta property="og:image" content="https://roundvideobot.github.io/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox='0%200%2064%2064'%20xmlns='http://www.w3.org/2000/svg'%20aria-hidden='true'%3E%3Ccircle%20cx='32'%20cy='32'%20r='25'%20fill='none'%20stroke='%232f9bea'%20stroke-width='7'/%3E%3Cpath%20d='M27%2021.5v21L44%2032z'%20fill='%232f9bea'/%3E%3C/svg%3E">
-<style>
-:root{--ink:#0e2135;--soft:#48607a;--sky:#2f9bea;--deep:#0b63b6;--mist:#eef6fe;--line:#d3e5f7}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main,header,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
-h1,h2,h3,.brand,.num b{font-family:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,sans-serif}
-header{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem;padding-bottom:1.25rem}
-.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem}
-.brand svg{width:2rem;height:2rem}
-nav a{margin-left:.9rem;color:var(--soft);text-decoration:none;font-size:.95rem}
-nav a[aria-current]{color:var(--ink);font-weight:600}
-a{color:var(--deep)}
-a:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:.4rem}
-h1{font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:2.5rem 0 1rem}
-.lead{font-size:1.2rem;color:var(--soft);max-width:36rem;margin:0 0 1.75rem}
-.cta{display:inline-block;background:var(--sky);color:#fff;font-weight:700;text-decoration:none;padding:.95rem 1.6rem;border-radius:999px}
-.cta:hover{background:var(--deep)}
-.sub{color:var(--soft);font-size:.95rem;margin:.8rem 0 0}
-.cover{display:block;width:100%;height:auto;border-radius:1.5rem;margin:2.5rem 0 0}
-h2{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em;margin:3.5rem 0 .9rem}
-h3{font-size:1.1rem;margin:1.6rem 0 .3rem}
-p{margin:0 0 1rem}
-.note{color:var(--soft);font-size:.97rem}
-ol.steps{list-style:none;counter-reset:s;padding:0;margin:0 0 1rem}
-ol.steps li{counter-increment:s;position:relative;padding:.35rem 0 .35rem 3rem;margin:0 0 .5rem}
-ol.steps li::before{content:counter(s);position:absolute;left:0;top:.2rem;width:2.1rem;height:2.1rem;border-radius:50%;border:3px solid var(--sky);color:var(--deep);font-weight:700;display:grid;place-items:center;font-size:.95rem}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.plan{background:var(--mist);border-radius:1.25rem;padding:1.25rem 1.4rem}
-.plan h3{margin-top:0}
-.plan ul{margin:0;padding-left:1.1rem}
-.plan li{margin:.25rem 0}
-dl{margin:0}
-dt{font-weight:700;margin-top:.9rem}
-dd{margin:0;color:var(--soft)}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1rem;margin:0;padding:0;list-style:none}
-.num b{display:block;font-size:2rem;line-height:1.1;color:var(--deep)}
-.num span{color:var(--soft)}
-.faq h3{border-top:1px solid var(--line);padding-top:1.1rem;margin-top:1.1rem}
-footer{margin-top:4rem;padding-top:1.5rem;padding-bottom:3rem;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
-footer p{margin:.3rem 0}
-footer .legal-links a{margin-right:1rem}
-.brand a{color:inherit;text-decoration:none}
-.legal h1{font-size:clamp(1.8rem,5vw,2.4rem)}
-.legal h2{font-size:1.25rem;margin:2rem 0 .5rem}
-.legal li{margin:.25rem 0}
-ul.guides{padding-left:1.1rem;margin:0}
-ul.guides li{margin:.4rem 0}
-@media (max-width:34rem){.plans{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="style.css">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Round Video Bot", "url": "https://roundvideobot.github.io/", "sameAs": ["https://t.me/RoundVideoBot"], "applicationCategory": "MultimediaApplication", "operatingSystem": "Telegram", "description": "Send a video, GIF, photo, sticker or voice message to @RoundVideoBot and get a Telegram round video (video note) back. No watermark. Free: 3 videos a day.", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I make a round video from a gallery video without a bot?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Telegram app records round videos only with the camera. To convert a ready video you need a bot."}}, {"@type": "Question", "name": "How long can a round video be?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 60 seconds. On Pro, the bot splits a longer video into several round videos."}}, {"@type": "Question", "name": "Is there a watermark?", "acceptedAnswer": {"@type": "Answer", "text": "No, on free or Pro."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, up to 3 videos a day, each up to 1 minute and 20 MB. Pro starts at $1."}}, {"@type": "Question", "name": "Can I add a caption to a round video?", "acceptedAnswer": {"@type": "Answer", "text": "No. Telegram's video note format has no caption. Send the text as a separate message."}}, {"@type": "Question", "name": "Why does a round video play without sound?", "acceptedAnswer": {"@type": "Answer", "text": "In the chat, round videos start muted. Tap the video to turn the sound on."}}, {"@type": "Question", "name": "How do I get help?", "acceptedAnswer": {"@type": "Answer", "text": "Write to @RoundVideoSupport in Telegram. An AI assistant answers 24/7, and a real person takes over hard questions."}}]}]</script>
 </head>
-<body>
+<body class="home">
 <header>
 <div class="brand"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke="#2f9bea" stroke-width="7"/><path d="M27 21.5v21L44 32z" fill="#2f9bea"/></svg>Round Video Bot</div>
+<nav class="jump" aria-label="Sections"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#guides">Guides</a></nav>
 <nav aria-label="Language"><a href="./" lang="en" aria-current="page">EN</a><a href="ru.html" lang="ru">RU</a><a href="uz.html" lang="uz">UZ</a></nav>
+<a class="cta" href="https://t.me/RoundVideoBot?start=site">Open bot</a>
 </header>
 <main>
+<section class="hero">
+<div>
 <h1>Turn any video into a Telegram round video</h1>
 <p class="lead">Telegram records round videos only with the camera. Round Video Bot makes one from any file you already have. Send it, get it back.</p>
 <a class="cta" href="https://t.me/RoundVideoBot?start=site">Open @RoundVideoBot in Telegram</a>
 <p class="sub">Free, no watermark, nothing to install</p>
+</div>
 <img class="cover" src="cover.jpg" width="860" height="482" alt="A video, a GIF, a photo, a sticker and a voice message all turning into one round video">
+</section>
 
+<section id="how">
 <h2>How it works</h2>
 <ol class="steps"><li>Open @RoundVideoBot in Telegram and press Start.</li><li>Send a video from your gallery, or forward one from any chat.</li><li>Get a round video back and forward it where you need it.</li></ol>
 <p class="note">Choose “Hide sender name” when you forward it, and it looks like you recorded it yourself.</p>
+</section>
 
+<section id="send">
 <h2>What you can send</h2>
+<ul class="kinds"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3z"/></svg>Video</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="14.7" text-anchor="middle" font-size="7.5" font-weight="700" font-family="system-ui,sans-serif" fill="currentColor" stroke="none">GIF</text></svg>GIF</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 15.5l-5-5-8.5 8.5"/></svg>Photo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4v-7z"/><path d="M14 3v4a3 3 0 0 0 3 3h4"/></svg>Sticker</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Voice message</li></ul>
 <p>Videos, GIFs, photos, stickers and voice messages. Each one comes back as a round video.</p>
+</section>
 
+<section id="chat">
 <h2>Use it inside any chat</h2>
 <p>The bot works in Telegram&#x27;s guest mode, so you can call it in a private or group chat without adding it.</p>
 <ol class="steps"><li>Find the video in the chat.</li><li>Reply to it and write @RoundVideoBot.</li><li>The bot posts the round video in that chat.</li></ol>
 <p class="note">In guest mode a bot sees only the message it was mentioned in and the replies to it.</p>
+</section>
 
+<section id="repair">
 <h2>Videos that will not play</h2>
 <p>Some videos are sent but Telegram&#x27;s player will not open them. The bot repairs these files and returns a round video that plays, with the same picture and sound.</p>
+</section>
 
+<section id="pricing">
 <h2>Free and Pro</h2>
 <div class="plans">
-<div class="plan"><h3>Free</h3><ul><li>3 videos a day</li><li>Up to 1 minute and 20 MB each</li><li>No watermark</li></ul></div>
-<div class="plan"><h3>Pro, from $1</h3><ul><li>No daily limit</li><li>Files up to 100 MB</li><li>Any length: long videos are split into several round videos</li><li>Priority processing</li><li>Send the video as a file</li></ul></div>
+<div class="plan"><h3>Free</h3><ul><li>3 videos a day</li><li>Up to 1 minute and 20 MB each</li><li>No watermark</li></ul><a class="cta" href="https://t.me/RoundVideoBot?start=site">Start free</a></div>
+<div class="plan"><h3>Pro, from $1</h3><ul><li>No daily limit</li><li>Files up to 100 MB</li><li>Any length: long videos are split into several round videos</li><li>Priority processing</li><li>Send the video as a file</li></ul><a class="cta" href="https://t.me/RoundVideoBot?start=site">Get Pro</a></div>
 </div>
+</section>
 
+<section id="why">
 <h2>Simple on purpose</h2>
-<dl><dt>One step</dt><dd>Send or forward the media and get the round video.</dd><dt>No effects</dt><dd>No frames or filters. Just a clean, high-quality round video.</dd><dt>No watermark</dt><dd>Not on the free plan either.</dd><dt>No ad messages</dt><dd>The bot does not send ads to your chat.</dd><dt>No stored videos</dt><dd>The bot does not keep the videos you send.</dd></dl>
+<dl><div><dt>One step</dt><dd>Send or forward the media and get the round video.</dd></div><div><dt>No effects</dt><dd>No frames or filters. Just a clean, high-quality round video.</dd></div><div><dt>No watermark</dt><dd>Not on the free plan either.</dd></div><div><dt>No ad messages</dt><dd>The bot does not send ads to your chat.</dd></div><div><dt>No stored videos</dt><dd>The bot does not keep the videos you send.</dd></div></dl>
+</section>
 
+<section id="numbers">
 <h2>In numbers</h2>
 <ul class="nums"><li class="num"><b>2022</b><span>launched</span></li><li class="num"><b>500,000</b><span>people have used it</span></li><li class="num"><b>30,000+</b><span>use it every month</span></li><li class="num"><b>Almost all</b><span>languages are supported</span></li></ul>
+</section>
 
-<section class="faq">
+<section class="faq" id="faq">
 <h2>Questions</h2>
 <h3>Can I make a round video from a gallery video without a bot?</h3><p>No. The Telegram app records round videos only with the camera. To convert a ready video you need a bot.</p><h3>How long can a round video be?</h3><p>Up to 60 seconds. On Pro, the bot splits a longer video into several round videos.</p><h3>Is there a watermark?</h3><p>No, on free or Pro.</p><h3>Is it free?</h3><p>Yes, up to 3 videos a day, each up to 1 minute and 20 MB. Pro starts at $1.</p><h3>Can I add a caption to a round video?</h3><p>No. Telegram&#x27;s video note format has no caption. Send the text as a separate message.</p><h3>Why does a round video play without sound?</h3><p>In the chat, round videos start muted. Tap the video to turn the sound on.</p><h3>How do I get help?</h3><p>Write to @RoundVideoSupport in Telegram. An AI assistant answers 24/7, and a real person takes over hard questions.</p>
 </section>
 
-<h2>Guides</h2><ul class="guides"><li><a href="long-video.html">How to send a long video as a round video in Telegram</a></li><li><a href="video-not-playing.html">A video will not play in Telegram: how to fix it</a></li><li><a href="gif-photo-sticker-voice.html">How to make a round video from a GIF, photo, sticker or voice message</a></li><li><a href="gallery-video.html">How to make a round video from a gallery video on iPhone and Android</a></li><li><a href="group-chat.html">How to make a round video right in a chat or group</a></li><li><a href="channel.html">How to post a round video in a Telegram channel</a></li><li><a href="limits.html">Telegram round video: length, size and format</a></li><li><a href="computer.html">How to make a round video on a computer</a></li></ul>
+<section id="guides">
+<h2>Guides</h2>
+<ul class="guides"><li><a href="long-video.html">How to send a long video as a round video in Telegram</a></li><li><a href="video-not-playing.html">A video will not play in Telegram: how to fix it</a></li><li><a href="gif-photo-sticker-voice.html">How to make a round video from a GIF, photo, sticker or voice message</a></li><li><a href="gallery-video.html">How to make a round video from a gallery video on iPhone and Android</a></li><li><a href="group-chat.html">How to make a round video right in a chat or group</a></li><li><a href="channel.html">How to post a round video in a Telegram channel</a></li><li><a href="limits.html">Telegram round video: length, size and format</a></li><li><a href="computer.html">How to make a round video on a computer</a></li></ul>
+</section>
 
-<p style="margin-top:3rem"><a class="cta" href="https://t.me/RoundVideoBot?start=site">Open @RoundVideoBot in Telegram</a></p>
+<section class="end">
+<p><a class="cta" href="https://t.me/RoundVideoBot?start=site">Open @RoundVideoBot in Telegram</a></p>
+</section>
 </main>
 <footer>
+<div>
 <p>Updates: <a href="https://t.me/videonote">@videonote</a></p>
 <p>Support: <a href="https://t.me/RoundVideoSupport">@RoundVideoSupport</a></p>
 <p><a href="https://www.producthunt.com/products/round-video-bot">Round Video Bot on Product Hunt</a></p>
-<p><a href="https://www.producthunt.com/products/round-video-bot/reviews/new?utm_source=badge-product_review&amp;utm_medium=badge&amp;utm_source=badge-round-video-bot" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/product_review.svg?product_id=1409950&amp;theme=neutral" alt="Round Video Bot - Turn any video into a Telegram round video note | Product Hunt" width="250" height="54" loading="lazy" style="display:block;margin-top:.6rem"></a></p>
-
+</div>
+<p><a href="https://www.producthunt.com/products/round-video-bot/reviews/new?utm_source=badge-product_review&amp;utm_medium=badge&amp;utm_source=badge-round-video-bot" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/product_review.svg?product_id=1409950&amp;theme=neutral" alt="Round Video Bot - Turn any video into a Telegram round video note | Product Hunt" width="250" height="54" loading="lazy"></a></p>
 <p class="legal-links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a></p>
 </footer>
 </body>

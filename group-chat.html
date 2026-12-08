@@ -12,67 +12,21 @@
 <meta property="og:description" content="Reply to a video in any Telegram chat and mention @RoundVideoBot. The round video appears in the same chat.">
 <meta property="og:url" content="https://roundvideobot.github.io/group-chat.html">
 <meta property="og:image" content="https://roundvideobot.github.io/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox='0%200%2064%2064'%20xmlns='http://www.w3.org/2000/svg'%20aria-hidden='true'%3E%3Ccircle%20cx='32'%20cy='32'%20r='25'%20fill='none'%20stroke='%232f9bea'%20stroke-width='7'/%3E%3Cpath%20d='M27%2021.5v21L44%2032z'%20fill='%232f9bea'/%3E%3C/svg%3E">
-<style>
-:root{--ink:#0e2135;--soft:#48607a;--sky:#2f9bea;--deep:#0b63b6;--mist:#eef6fe;--line:#d3e5f7}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main,header,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
-h1,h2,h3,.brand,.num b{font-family:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,sans-serif}
-header{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem;padding-bottom:1.25rem}
-.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem}
-.brand svg{width:2rem;height:2rem}
-nav a{margin-left:.9rem;color:var(--soft);text-decoration:none;font-size:.95rem}
-nav a[aria-current]{color:var(--ink);font-weight:600}
-a{color:var(--deep)}
-a:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:.4rem}
-h1{font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:2.5rem 0 1rem}
-.lead{font-size:1.2rem;color:var(--soft);max-width:36rem;margin:0 0 1.75rem}
-.cta{display:inline-block;background:var(--sky);color:#fff;font-weight:700;text-decoration:none;padding:.95rem 1.6rem;border-radius:999px}
-.cta:hover{background:var(--deep)}
-.sub{color:var(--soft);font-size:.95rem;margin:.8rem 0 0}
-.cover{display:block;width:100%;height:auto;border-radius:1.5rem;margin:2.5rem 0 0}
-h2{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em;margin:3.5rem 0 .9rem}
-h3{font-size:1.1rem;margin:1.6rem 0 .3rem}
-p{margin:0 0 1rem}
-.note{color:var(--soft);font-size:.97rem}
-ol.steps{list-style:none;counter-reset:s;padding:0;margin:0 0 1rem}
-ol.steps li{counter-increment:s;position:relative;padding:.35rem 0 .35rem 3rem;margin:0 0 .5rem}
-ol.steps li::before{content:counter(s);position:absolute;left:0;top:.2rem;width:2.1rem;height:2.1rem;border-radius:50%;border:3px solid var(--sky);color:var(--deep);font-weight:700;display:grid;place-items:center;font-size:.95rem}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.plan{background:var(--mist);border-radius:1.25rem;padding:1.25rem 1.4rem}
-.plan h3{margin-top:0}
-.plan ul{margin:0;padding-left:1.1rem}
-.plan li{margin:.25rem 0}
-dl{margin:0}
-dt{font-weight:700;margin-top:.9rem}
-dd{margin:0;color:var(--soft)}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1rem;margin:0;padding:0;list-style:none}
-.num b{display:block;font-size:2rem;line-height:1.1;color:var(--deep)}
-.num span{color:var(--soft)}
-.faq h3{border-top:1px solid var(--line);padding-top:1.1rem;margin-top:1.1rem}
-footer{margin-top:4rem;padding-top:1.5rem;padding-bottom:3rem;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
-footer p{margin:.3rem 0}
-footer .legal-links a{margin-right:1rem}
-.brand a{color:inherit;text-decoration:none}
-.legal h1{font-size:clamp(1.8rem,5vw,2.4rem)}
-.legal h2{font-size:1.25rem;margin:2rem 0 .5rem}
-.legal li{margin:.25rem 0}
-ul.guides{padding-left:1.1rem;margin:0}
-ul.guides li{margin:.4rem 0}
-@media (max-width:34rem){.plans{grid-template-columns:1fr}}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to make a round video right in a chat or group", "description": "Reply to a video in any Telegram chat and mention @RoundVideoBot. The round video appears in the same chat.", "inLanguage": "en", "datePublished": "2026-12-08", "mainEntityOfPage": "https://roundvideobot.github.io/group-chat.html", "author": {"@type": "Organization", "name": "Round Video Bot", "url": "https://roundvideobot.github.io/"}}</script>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to make a round video right in a chat or group", "description": "Reply to a video in any Telegram chat and mention @RoundVideoBot. The round video appears in the same chat.", "inLanguage": "en", "datePublished": "2026-12-08", "mainEntityOfPage": "https://roundvideobot.github.io/group-chat.html", "author": {"@type": "Organization", "name": "Round Video Bot", "url": "https://roundvideobot.github.io/"}, "dateModified": "2026-12-08"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roundvideobot.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How to make a round video right in a chat or group", "item": "https://roundvideobot.github.io/group-chat.html"}]}]</script>
 </head>
 <body>
 <header>
 <div class="brand"><a href="./"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke="#2f9bea" stroke-width="7"/><path d="M27 21.5v21L44 32z" fill="#2f9bea"/></svg></a><a href="./">Round Video Bot</a></div>
 <nav aria-label="Language"><a href="group-chat.html" lang="en" aria-current="page">EN</a><a href="group-chat-ru.html" lang="ru">RU</a></nav>
+<a class="cta" href="https://t.me/RoundVideoBot?start=site">Open bot</a>
 </header>
 <main class="legal">
 <h1>How to make a round video right in a chat or group</h1>
 <p class="lead">You do not have to open the bot. Round Video Bot works in Telegram guest mode: reply to a video in any chat and mention the bot, and the round video appears in the same chat.</p>
+<p class="note">Updated: December 8, 2026</p>
 <h2>Steps</h2><ol class="steps"><li>Find the video in a private or group chat.</li><li>Reply to it and write @RoundVideoBot.</li><li>The bot sends the round video to this chat.</li></ol>
 <h2>What the bot sees</h2><p>You do not need to add the bot to the group. In guest mode the bot sees only the message that mentions it and the replies to that message.</p>
 <p style="margin-top:2.5rem"><a class="cta" href="https://t.me/RoundVideoBot?start=site">Open @RoundVideoBot in Telegram</a></p>

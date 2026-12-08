@@ -80,7 +80,10 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:.2rem;width:
 dl{margin:0}
 dt{font-weight:700;margin-top:.9rem}
 dd{margin:0;color:var(--soft)}
-.home dl{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.home dl{display:flex;flex-wrap:wrap;justify-content:center}
+.home dl div{flex:1 1 16rem}
+@media (min-width:35.5rem){.home dl div{flex:0 1 calc((100% - 1rem)/2)}}
+@media (min-width:53rem){.home dl div{flex-basis:calc((100% - 2rem)/3)}}
 .home dl div{padding-top:0;overflow:hidden}
 .home dt{margin:0;display:flex;flex-wrap:wrap;align-items:center}
 .home dt img{order:-1;width:calc(100% + 2.8rem);height:auto;margin:0 -1.4rem 1rem}

@@ -106,10 +106,9 @@ footer .legal-links a{margin-right:1rem}
 /* comparison tables */
 .table{position:relative;overflow-x:auto;margin:1.5rem 0;border:1px solid var(--line);border-radius:1.25rem}
 table{width:100%;border-collapse:collapse;font-size:.95rem}
-caption{text-align:left;padding:.8rem 1rem;color:var(--soft);font-size:.9rem}
 th,td{padding:.55rem .5rem;border-top:1px solid var(--line);text-align:center}
 tbody th,thead td{position:sticky;left:0;z-index:1;background:var(--card);text-align:left;font-weight:600;min-width:8.5rem;padding-left:.9rem;box-shadow:1px 0 0 var(--line)}
 thead th{vertical-align:bottom;line-height:1.25;font-size:.9rem}
-thead th small{display:block;font-weight:400;color:var(--soft);font-size:.78rem}
 thead th:first-of-type,tbody td:first-of-type{background:var(--mist)}
-@media (max-width:30rem){table{font-size:.88rem}tbody th,thead td{min-width:7rem;padding-left:.7rem}thead th small{font-size:.7rem}}
+@media (max-width:30rem){table{font-size:.88rem}tbody th,thead td{min-width:7rem;padding-left:.7rem}}
+.tested{margin-top:2.5rem;color:var(--soft);font-size:.82rem}

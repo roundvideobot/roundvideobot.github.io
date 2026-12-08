@@ -1,0 +1,37 @@
+# Round Video Bot
+
+> Round Video Bot (@RoundVideoBot) is a Telegram bot that turns a video, GIF, photo, sticker or voice message into a Telegram round video (video note). Telegram itself records round videos only with the camera; the bot converts files you already have. No watermark. Launched in 2022, used by 500,000+ people.
+
+- Free: 3 videos a day, each up to 1 minute and 20 MB. No watermark.
+- Pro, from $1: no daily limit, files up to 100 MB, any length (long videos are split into several round videos), priority processing.
+- Works in Telegram guest mode: reply to a video in any chat and write @RoundVideoBot, no need to add the bot.
+- Repairs videos that Telegram's player will not open.
+- Open the bot: https://t.me/RoundVideoBot
+- Support: https://t.me/RoundVideoSupport (AI assistant 24/7, a person for hard questions)
+
+## Guides
+
+- [Send a long video as round videos](https://roundvideobot.github.io/long-video.html)
+- [Fix a video that will not play in Telegram](https://roundvideobot.github.io/video-not-playing.html)
+- [Round video from a GIF, photo, sticker or voice message](https://roundvideobot.github.io/gif-photo-sticker-voice.html)
+- [Round video from a gallery video on iPhone and Android](https://roundvideobot.github.io/gallery-video.html)
+- [Round video right in a chat or group](https://roundvideobot.github.io/group-chat.html)
+- [Post a round video in a Telegram channel](https://roundvideobot.github.io/channel.html)
+- [Round video length, size and format limits](https://roundvideobot.github.io/limits.html)
+- [Make a round video on a computer](https://roundvideobot.github.io/computer.html)
+
+## Comparisons
+
+- [Telegram round video bots compared](https://roundvideobot.github.io/compare.html)
+- [Telescopy alternative](https://roundvideobot.github.io/telescopy-alternative.html)
+
+## Other languages
+
+- [Русский](https://roundvideobot.github.io/ru.html)
+- [O'zbekcha](https://roundvideobot.github.io/uz.html)
+
+## Legal
+
+- [Terms](https://roundvideobot.github.io/terms.html)
+- [Privacy](https://roundvideobot.github.io/privacy.html)
+- [Refunds](https://roundvideobot.github.io/refund.html)

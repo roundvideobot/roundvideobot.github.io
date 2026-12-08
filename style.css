@@ -63,8 +63,8 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:.2rem;width:
 
 /* what you can send */
 .kinds{grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr))}
-.kinds li{display:grid;justify-items:center;gap:.5rem;font-weight:600;text-align:center}
-.kinds svg{width:2.2rem;height:2.2rem;fill:none;stroke:var(--sky);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kinds li{padding:0 0 1rem;overflow:hidden;font-weight:600;text-align:center}
+.kinds img{display:block;width:100%;height:auto;margin-bottom:.9rem}
 
 /* plans */
 .plans{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
@@ -81,7 +81,9 @@ dl{margin:0}
 dt{font-weight:700;margin-top:.9rem}
 dd{margin:0;color:var(--soft)}
 .home dl{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.home dt{margin:0}
+.home dl div{padding-top:0;overflow:hidden}
+.home dt{margin:0;display:flex;flex-wrap:wrap;align-items:center}
+.home dt img{order:-1;width:calc(100% + 2.8rem);height:auto;margin:0 -1.4rem 1rem}
 .home dt::before{content:"✓";color:var(--sky);font-weight:700;margin-right:.5rem}
 
 /* numbers */

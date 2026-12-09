@@ -24,6 +24,8 @@
 
 - [Telegram round video bots compared](https://roundvideobot.github.io/compare.html)
 - [Telescopy alternative](https://roundvideobot.github.io/telescopy-alternative.html)
+- [Кругляшок (@VideoNoteBot) alternative](https://roundvideobot.github.io/videonotebot-alternative.html)
+- [Roundy (@roundNoteBot) alternative](https://roundvideobot.github.io/roundnotebot-alternative.html)
 
 ## На русском
 
@@ -50,6 +52,10 @@
 - [Telegram kanalga dumaloq video qanday joylanadi](https://roundvideobot.github.io/channel-uz.html)
 - [Telegram dumaloq videosi: davomiyligi, hajmi va formati](https://roundvideobot.github.io/limits-uz.html)
 - [Kompyuterda dumaloq video qanday yasaladi](https://roundvideobot.github.io/computer-uz.html)
+- [Telegram dumaloq video botlari taqqoslanganda](https://roundvideobot.github.io/compare-uz.html)
+- [Suv belgisisiz Telescopy muqobili](https://roundvideobot.github.io/telescopy-alternative-uz.html)
+- [Kanalga obunasiz Кругляшок muqobili](https://roundvideobot.github.io/videonotebot-alternative-uz.html)
+- [Roundy muqobili: bepul va obunasiz dumaloq videolar](https://roundvideobot.github.io/roundnotebot-alternative-uz.html)
 
 ## Other languages
 

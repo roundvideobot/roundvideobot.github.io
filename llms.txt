@@ -24,8 +24,8 @@
 
 - [Telegram round video bots compared](https://roundvideobot.github.io/compare.html)
 - [Telescopy alternative](https://roundvideobot.github.io/telescopy-alternative.html)
-- [Кругляшок (@VideoNoteBot) alternative](https://roundvideobot.github.io/videonotebot-alternative.html)
-- [Roundy (@roundNoteBot) alternative](https://roundvideobot.github.io/roundnotebot-alternative.html)
+- [Кругляшок alternative](https://roundvideobot.github.io/videonotebot-alternative.html)
+- [Roundy alternative](https://roundvideobot.github.io/roundnotebot-alternative.html)
 
 ## На русском
 
@@ -39,8 +39,8 @@
 - [Как сделать кружок на компьютере](https://roundvideobot.github.io/computer-ru.html)
 - [Боты для кружков в Telegram: сравнение](https://roundvideobot.github.io/compare-ru.html)
 - [Альтернатива Telescopy без водяного знака](https://roundvideobot.github.io/telescopy-alternative-ru.html)
-- [Альтернатива Кругляшку (@VideoNoteBot) без подписки на канал](https://roundvideobot.github.io/videonotebot-alternative-ru.html)
-- [Альтернатива Roundy (@roundNoteBot): кружки бесплатно и без подписки](https://roundvideobot.github.io/roundnotebot-alternative-ru.html)
+- [Альтернатива Кругляшку без подписки на канал](https://roundvideobot.github.io/videonotebot-alternative-ru.html)
+- [Альтернатива Roundy: кружки бесплатно и без подписки](https://roundvideobot.github.io/roundnotebot-alternative-ru.html)
 
 ## O'zbekcha
 

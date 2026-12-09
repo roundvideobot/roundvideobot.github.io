@@ -17,6 +17,7 @@
 - [Round video from a gallery video on iPhone and Android](https://roundvideobot.github.io/gallery-video.html)
 - [Round video right in a chat or group](https://roundvideobot.github.io/group-chat.html)
 - [Post a round video in a Telegram channel](https://roundvideobot.github.io/channel.html)
+- [Hide the sender name when forwarding in Telegram](https://roundvideobot.github.io/hide-sender-name.html)
 - [Round video length, size and format limits](https://roundvideobot.github.io/limits.html)
 - [Make a round video on a computer](https://roundvideobot.github.io/computer.html)
 
@@ -35,6 +36,7 @@
 - [Как сделать кружок из видео в галерее на iPhone и Android](https://roundvideobot.github.io/gallery-video-ru.html)
 - [Как сделать кружок прямо в чате или группе](https://roundvideobot.github.io/group-chat-ru.html)
 - [Как выложить кружок в Telegram-канал](https://roundvideobot.github.io/channel-ru.html)
+- [Как скрыть имя отправителя в Telegram](https://roundvideobot.github.io/hide-sender-name-ru.html)
 - [Кружок в Telegram: длина, размер и формат](https://roundvideobot.github.io/limits-ru.html)
 - [Как сделать кружок на компьютере](https://roundvideobot.github.io/computer-ru.html)
 - [Боты для кружков в Telegram: сравнение](https://roundvideobot.github.io/compare-ru.html)
@@ -50,6 +52,7 @@
 - [iPhone va Androidda galereyadagi videodan dumaloq video yasash](https://roundvideobot.github.io/gallery-video-uz.html)
 - [Chat yoki guruhning o‘zida dumaloq video yasash](https://roundvideobot.github.io/group-chat-uz.html)
 - [Telegram kanalga dumaloq video qanday joylanadi](https://roundvideobot.github.io/channel-uz.html)
+- [Telegramda yuboruvchi ismini yashirish](https://roundvideobot.github.io/hide-sender-name-uz.html)
 - [Telegram dumaloq videosi: davomiyligi, hajmi va formati](https://roundvideobot.github.io/limits-uz.html)
 - [Kompyuterda dumaloq video qanday yasaladi](https://roundvideobot.github.io/computer-uz.html)
 - [Telegram dumaloq video botlari taqqoslanganda](https://roundvideobot.github.io/compare-uz.html)

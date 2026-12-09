@@ -119,3 +119,4 @@ thead th{vertical-align:bottom;line-height:1.25;font-size:.9rem;white-space:nowr
 thead th:first-of-type,tbody td:first-of-type{background:var(--mist)}
 @media (max-width:30rem){table{font-size:.88rem}tbody th,thead td{min-width:6rem;padding-left:.7rem}th,td{padding-inline:.4rem}thead th{font-size:.8rem}}
 .tested{margin-top:2.5rem;color:var(--soft);font-size:.82rem}
+.specs td{text-align:left;min-width:8rem}

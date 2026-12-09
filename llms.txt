@@ -25,6 +25,32 @@
 - [Telegram round video bots compared](https://roundvideobot.github.io/compare.html)
 - [Telescopy alternative](https://roundvideobot.github.io/telescopy-alternative.html)
 
+## На русском
+
+- [Как отправить длинное видео кружком в Telegram](https://roundvideobot.github.io/long-video-ru.html)
+- [Видео не открывается в Telegram: как исправить](https://roundvideobot.github.io/video-not-playing-ru.html)
+- [Как сделать кружок из GIF, фото, стикера или голосового](https://roundvideobot.github.io/gif-photo-sticker-voice-ru.html)
+- [Как сделать кружок из видео в галерее на iPhone и Android](https://roundvideobot.github.io/gallery-video-ru.html)
+- [Как сделать кружок прямо в чате или группе](https://roundvideobot.github.io/group-chat-ru.html)
+- [Как выложить кружок в Telegram-канал](https://roundvideobot.github.io/channel-ru.html)
+- [Кружок в Telegram: длина, размер и формат](https://roundvideobot.github.io/limits-ru.html)
+- [Как сделать кружок на компьютере](https://roundvideobot.github.io/computer-ru.html)
+- [Боты для кружков в Telegram: сравнение](https://roundvideobot.github.io/compare-ru.html)
+- [Альтернатива Telescopy без водяного знака](https://roundvideobot.github.io/telescopy-alternative-ru.html)
+- [Альтернатива Кругляшку (@VideoNoteBot) без подписки на канал](https://roundvideobot.github.io/videonotebot-alternative-ru.html)
+- [Альтернатива Roundy (@roundNoteBot): кружки бесплатно и без подписки](https://roundvideobot.github.io/roundnotebot-alternative-ru.html)
+
+## O'zbekcha
+
+- [Telegramda uzun videoni dumaloq video qilib yuborish](https://roundvideobot.github.io/long-video-uz.html)
+- [Telegramda video ochilmayapti: qanday tuzatish mumkin](https://roundvideobot.github.io/video-not-playing-uz.html)
+- [GIF, rasm, stiker yoki ovozli xabardan dumaloq video yasash](https://roundvideobot.github.io/gif-photo-sticker-voice-uz.html)
+- [iPhone va Androidda galereyadagi videodan dumaloq video yasash](https://roundvideobot.github.io/gallery-video-uz.html)
+- [Chat yoki guruhning o‘zida dumaloq video yasash](https://roundvideobot.github.io/group-chat-uz.html)
+- [Telegram kanalga dumaloq video qanday joylanadi](https://roundvideobot.github.io/channel-uz.html)
+- [Telegram dumaloq videosi: davomiyligi, hajmi va formati](https://roundvideobot.github.io/limits-uz.html)
+- [Kompyuterda dumaloq video qanday yasaladi](https://roundvideobot.github.io/computer-uz.html)
+
 ## Other languages
 
 - [Русский](https://roundvideobot.github.io/ru.html)

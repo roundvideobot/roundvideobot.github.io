@@ -8,6 +8,8 @@
 - Repairs videos that Telegram's player will not open.
 - Open the bot: https://t.me/RoundVideoBot
 - Support: https://t.me/RoundVideoSupport (AI assistant 24/7, a person for hard questions)
+- Facebook: https://www.facebook.com/roundvideobot/
+- Instagram: https://www.instagram.com/roundvideobot
 
 ## Guides
 

@@ -105,10 +105,20 @@ ul.guides a{display:block;height:100%;padding:1rem 1.2rem;font-weight:600;line-h
 ul.guides a:hover{border-color:var(--sky)}
 
 /* footer */
-footer{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-between;margin-top:4rem;padding-block:1.5rem 3rem;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+footer{display:grid;gap:2rem 3rem;margin-top:4rem;padding-block:3rem;background:var(--mist);border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
 .home footer{margin-top:0}
-footer p{margin:.3rem 0}
-footer .legal-links a{margin-right:1rem}
+@media (min-width:48rem){footer{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+footer p{margin:0 0 .75rem;max-width:22rem}
+footer img{display:block}
+.foot-logo{font:700 1.05rem ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,sans-serif}
+.foot-logo a{display:inline-flex;align-items:center;gap:.6rem;color:var(--ink);text-decoration:none}
+.foot-logo svg{width:2rem;height:2rem}
+footer nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1.5rem}
+footer h2,.home footer h2{margin:0 0 .6rem;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;padding-block:.25rem;color:var(--ink)}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:var(--deep);text-decoration:underline}
 
 /* comparison tables */
 .table{position:relative;overflow-x:auto;margin:1.5rem 0;border:1px solid var(--line);border-radius:1.25rem}

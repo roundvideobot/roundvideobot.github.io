@@ -4,7 +4,7 @@
 
 - Free: 3 videos a day, each up to 1 minute and 20 MB. No watermark.
 - Pro, from $1: no daily limit, files up to 100 MB, any length (long videos are split into several round videos), priority processing.
-- Works in Telegram guest mode: reply to a video in any chat and write @RoundVideoBot, no need to add the bot.
+- Works in Telegram guest mode (launched by Telegram on May 7, 2026): reply to a video in any chat and write @RoundVideoBot, no need to add the bot. The bot sees only the message that mentions it and the replied-to message.
 - Repairs videos that Telegram's player will not open.
 - Open the bot: https://t.me/RoundVideoBot
 - Support: https://t.me/RoundVideoSupport (AI assistant 24/7, a person for hard questions)
@@ -18,6 +18,7 @@
 - [Round video from a GIF, photo, sticker or voice message](https://roundvideobot.github.io/gif-photo-sticker-voice.html)
 - [Round video from a gallery video on iPhone and Android](https://roundvideobot.github.io/gallery-video.html)
 - [Round video right in a chat or group](https://roundvideobot.github.io/group-chat.html)
+- [Telegram guest mode: use @RoundVideoBot in any chat](https://roundvideobot.github.io/guest-mode.html)
 - [Post a round video in a Telegram channel](https://roundvideobot.github.io/channel.html)
 - [Hide the sender name when forwarding in Telegram](https://roundvideobot.github.io/hide-sender-name.html)
 - [Round video length, size and format limits](https://roundvideobot.github.io/limits.html)
@@ -37,6 +38,7 @@
 - [Как сделать кружок из GIF, фото, стикера или голосового](https://roundvideobot.github.io/gif-photo-sticker-voice-ru.html)
 - [Как сделать кружок из видео в галерее на iPhone и Android](https://roundvideobot.github.io/gallery-video-ru.html)
 - [Как сделать кружок прямо в чате или группе](https://roundvideobot.github.io/group-chat-ru.html)
+- [Гостевой режим Telegram: @RoundVideoBot в любом чате](https://roundvideobot.github.io/guest-mode-ru.html)
 - [Как выложить кружок в Telegram-канал](https://roundvideobot.github.io/channel-ru.html)
 - [Как скрыть имя отправителя в Telegram](https://roundvideobot.github.io/hide-sender-name-ru.html)
 - [Кружок в Telegram: длина, размер и формат](https://roundvideobot.github.io/limits-ru.html)
@@ -53,6 +55,7 @@
 - [GIF, rasm, stiker yoki ovozli xabardan dumaloq video yasash](https://roundvideobot.github.io/gif-photo-sticker-voice-uz.html)
 - [iPhone va Androidda galereyadagi videodan dumaloq video yasash](https://roundvideobot.github.io/gallery-video-uz.html)
 - [Chat yoki guruhning o‘zida dumaloq video yasash](https://roundvideobot.github.io/group-chat-uz.html)
+- [Telegram mehmon rejimi: @RoundVideoBot istalgan chatda](https://roundvideobot.github.io/guest-mode-uz.html)
 - [Telegram kanalga dumaloq video qanday joylanadi](https://roundvideobot.github.io/channel-uz.html)
 - [Telegramda yuboruvchi ismini yashirish](https://roundvideobot.github.io/hide-sender-name-uz.html)
 - [Telegram dumaloq videosi: davomiyligi, hajmi va formati](https://roundvideobot.github.io/limits-uz.html)

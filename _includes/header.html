@@ -1,0 +1,13 @@
+{%- case include.lang -%}
+{%- when "ru" -%}{%- assign home = "/ru.html" -%}{%- assign how = "Как работает" -%}{%- assign pricing = "Тарифы" -%}{%- assign faq = "Вопросы" -%}{%- assign guides = "Инструкции" -%}{%- assign cta = "Открыть бота" -%}
+{%- when "uz" -%}{%- assign home = "/uz.html" -%}{%- assign how = "Qanday ishlaydi" -%}{%- assign pricing = "Tariflar" -%}{%- assign faq = "Savollar" -%}{%- assign guides = "Qo‘llanmalar" -%}{%- assign cta = "Botni ochish" -%}
+{%- else -%}{%- assign home = "/" -%}{%- assign how = "How it works" -%}{%- assign pricing = "Pricing" -%}{%- assign faq = "FAQ" -%}{%- assign guides = "Guides" -%}{%- assign cta = "Open bot" -%}
+{%- endcase -%}
+<header>
+<div class="brand"><a href="{{ home }}"{% if include.home %} aria-current="page"{% endif %}><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke="#2f9bea" stroke-width="7"/><path d="M27 21.5v21L44 32z" fill="#2f9bea"/></svg>Round Video Bot</a></div>
+<nav class="jump" aria-label="Sections"><a href="{{ home }}#how">{{ how }}</a><a href="{{ home }}#pricing">{{ pricing }}</a><a href="{{ home }}#faq">{{ faq }}</a><a href="{{ home }}#guides">{{ guides }}</a></nav>
+{%- if include.en %}
+<nav aria-label="Language"><a href="{{ include.en }}" lang="en"{% if include.lang == "en" %} aria-current="page"{% endif %}>EN</a><a href="{{ include.ru }}" lang="ru"{% if include.lang == "ru" %} aria-current="page"{% endif %}>RU</a>{% if include.uz %}<a href="{{ include.uz }}" lang="uz"{% if include.lang == "uz" %} aria-current="page"{% endif %}>UZ</a>{% endif %}</nav>
+{%- endif %}
+<a class="cta" href="https://t.me/RoundVideoBot?start=site">{{ cta }}</a>
+</header>

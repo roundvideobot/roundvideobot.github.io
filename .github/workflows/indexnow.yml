@@ -1,0 +1,13 @@
+# Tells Bing (and other IndexNow engines) about all sitemap URLs after each GitHub Pages build.
+name: IndexNow
+on: page_build
+jobs:
+  ping:
+    if: github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          grep -oP '(?<=<loc>)[^<]+' sitemap.xml \
+            | jq -Rn '{host: "roundvideobot.github.io", key: "29f5076a29d98c08ee908a0897c9b812", urlList: [inputs]}' \
+            | curl -fsS -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @- -w '%{http_code}\n'
